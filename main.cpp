@@ -34,16 +34,39 @@ void swap_values() {
     (void)b;
 }
 
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int silver_quartz();
-extern "C" void cobalt_boulder();
-extern "C" void calm_signal();
+extern "C" void quiet_summit();
+extern "C" void lunar_kite();
+extern "C" void lunar_maple();
 
 int main() {
     divisor_count();
     count_down();
     char_frequency();
     swap_values();
-    cobalt_boulder();
-    calm_signal();
+    digit_count();
+    least_multiple();
+    quiet_summit();
+    lunar_kite();
+    lunar_maple();
     return silver_quartz();
 }
